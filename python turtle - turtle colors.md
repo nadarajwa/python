@@ -20,8 +20,8 @@ Selain itu, ada banyak nama di dalam daftar warna HTML yang dapat bekerja juga, 
 4. Warna Hex  
 Bisa juga menggunakan code warna hex, sama seperti di HTML dan CSS.
 Warna hex dimulai dengan tanda "#", Bisa juga menggunakan pemilihan warna yang telah tersedia pada W3Schools untuk menentukan kode hex dari warna apapun.
-5. Warna Latar Belakang
-Gunakan turtle.bgcolor() untuk mengatur warna latar jendela.
+5. Warna Latar Belakang  
+Gunakan turtle.bgcolor() untuk mengatur warna latar jendela. Menggunakan turtle.bgcolor() bukan t.bgcolor(), karena warna latar belakang milik jendela, bukan turtle.  
 
 ## Attribute  
 Contoh code dalam materi turtle colors di W3Schools  
