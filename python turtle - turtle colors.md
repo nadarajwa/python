@@ -142,14 +142,27 @@ Contoh code dalam materi turtle colors di W3Schools
 
   turtle.done()  
   
-## Security and Privacy  
+## Security and Privacy   
 
-## Technical Summary  
+Metode warna pada turtle tidak membutuhkan akses jaringan dan tidak mengumpulkan data pribadi, sehingga tidak ada keamanan dan privasi khusus.  
 
-## Spesifications
+## Technical Summary   
+
+Modul turtle masuk ke dalam bagian dari pustaka standar python dan menggunakan tkinter untuk menggambar grafis. Warnanya dapat diterapkan pada pena, kode hex, dan latar belakang.  
+
+## Spesifications  
+
+| **Nama Item** | **Keterangan** |
+|---|---|   
+| Warna pena | pencolor() |  
+| Warna latar belakang | turtle.bgcolor() |  
+| Format warna | nama ("red") atau kode hex ("#04AA6D") |  
 
 ## Compability  
 
+Python turtle memerlukan modul opsional. Installer python.org untuk Windows dan macOS sudah menyertainya, tapi beberapa Distribusi Linux dan platform lain dapat mengemasnya secara terpisah.  
+
 ## Reference  
 
-1. https://www.w3schools.com/python/python_turtle_colors.asp  
+1. Python Turtle Colors. (t.t.). W3Schools. Diambil 27 Desember 2026, dari https://www.w3schools.com/python/python_turtle_colors.asp
+2. turtle—Turtle graphics. (t.t.). Python documentation. Diambil 27 Desember 2026, dari https://docs.python.org/3/library/turtle.html  
