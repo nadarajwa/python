@@ -24,3 +24,94 @@ Gunakan circle() untuk menggambar sebuah lingkaran. Angka yang di masukan adalah
 Caranya dengan menambahkan angka kedua untuk menggambar hanya sebagian lingkaran. Angka kedua akan menunjukkan berapa derajat lingkaran yang ingin digambar.
 
 ## Attribute  
+Contoh code dalam materi turtle shapes di W3Schools  
+
+1. Gambar kotak dengan loop: Menggambar kotak dengan for loop  
+
+   import turtle  
+
+   t = turtle.Turtle()  
+   for i in range(4):  
+     t.forward(100)  
+     t.left(90)  
+
+   turtle.done()    
+
+2. Gambar segitiga: Menggambar sebuah segitiga
+
+   import turtle
+
+   t = turtle.Turtle()  
+   for i in range(3):  
+   t.forward(100)  
+   t.left(120)  
+
+   turtle.done()
+
+3. Bentuk apapuun dengan sisi yang sama: Menggambar bentuk dengan 5 sisi
+
+   import turtle
+
+   t = turtle.Turtle()  
+   sides = 5
+
+   for i in range(sides):  
+   t.forward(80)  
+   t.left(360 / sides)
+
+   turtle.done()
+
+4. Bentuk dengan fungsi: Menggambar tiga bentuk dengan fungsi
+
+   import turtle
+
+   t = turtle.Turtle()
+
+   def polygon(sides, size):  
+     For i in range(sides):  
+     t.forward(size)  
+     t.left(360 / sides)
+
+   polygon(3, 80)  
+   polygon(4, 80)  
+   polygon(5, 80)
+
+   turtle.done()
+
+5. Gambar lingkaran: Menggambar sebuah lingkaran dengan jari-jari 50
+
+   import turtle
+
+   t = turtle.Turtle()  
+   t.circle(50)
+
+   turtle. done()
+
+6. Bagian dari lingkaran: Menggambar setengah lingkaran
+
+   import turtle
+
+   t = turtle.Turtle()  
+   t.circle(50, 180)
+
+   turtle.done()
+
+## Example  
+### code snipet 1  
+### code snipet 2  
+### code snipet 3  
+### code snipet 4  
+### code snipet 5  
+
+## Security and Privacy  
+
+## Technical Summary  
+
+## Spesifications  
+
+## Compability  
+
+## Reference  
+
+1. Python Turtle Shapes. (t.t.). W3Schools. Diambil 27 Desember 2026, dari https://www.w3schools.com/python/python_turtle_shapes.asp  
+   
