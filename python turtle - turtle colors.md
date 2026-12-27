@@ -1,0 +1,94 @@
+---  
+date: 2026-12-27  
+title: turtle colors  
+group: python turtle
+sorts: 5   
+terms: programing
+owner: Nadiya Noviana Lestari  
+description: untuk pengaturan warna pada modul turtle  
+---  
+
+## General
+
+1. Warna Pena  
+Warna pena digunakan untuk mengatur warna pada garis dengan menggunakan pencolor()
+2. Ganti Warna saat Menggambar  
+Untuk mengganti warna pena bisa dilakukan sesering yang diinginkan. Warna-warna baru yang dipilih akan dipakai untuk garis-garis yang digambar setelah diganti.
+3. Nama Warna  
+Turtle mengetahui banyak warna contohnya "red", "green", "blue", "yellow", "orange", "purple", "pink", "brown", "gray", "black", dan "white".
+Selain itu, ada banyak nama di dalam daftar warna HTML yang dapat bekerja juga, seperti "lightblue" dan "gold".  
+4. Warna Hex  
+Bisa juga menggunakan code warna hex, sama seperti di HTML dan CSs.
+Warna hex dimulai dengan tanda "#", Bisa juga menggunakan pemilihan warna yang telah tersedia pada W3Schools untuk menentukan kode hex dari warna apapun.
+5. Warna Latar Belakang
+Gunakan turtle.bgcolor() untuk mengatur warna latar jendela.
+
+## Attribute  
+Contoh code dalam materi turtle colors di W3Schools  
+
+1. Warna pena: Membuat gambar garis merah
+
+   import turtle
+
+   t = turtle.Turtle()  
+   t.pencolor("red")  
+   t.forward(100)
+
+   turtle.done()
+
+- Dengan kode ini garis besar pada turtle juga mendapatkan warna pena.  
+
+2. Ganti warna saat menggambar: Menggambar garis dalam tiga warna
+
+  import turtle  
+
+  t = turtle.Turtle()  
+  t.pencolor("red)  
+  t.forward(100)  
+  t.left(90)  
+  t.pencolor("blue")  
+  t.left(100)  
+  t.pencolor("green")  
+  t.forward(100)  
+
+  turtle.done()  
+  
+3. Warna hex: Menggambar garis berwarna hijau di W3Schools
+
+  import turtle  
+
+  t = turtle.Turtle()  
+  t.pencolor("#04AA6D")  
+  t.forward(100)  
+
+  turtle.done()  
+  
+4. Warna latar belakang: Membuat latar berwarna biru terang
+
+  import turtle  
+
+  turtle,bgcolor("lightblue")  
+
+  t = turtle.Turtle()  
+  t.forward(100)  
+
+  turtle.done()  
+  
+## Example
+### code snipet 1  
+### code snipet 2  
+### code snipet 3  
+### code snipet 4
+### code snipet 5
+
+## Security and Privacy  
+
+## Technical Summary  
+
+## Spesifications
+
+## Compability  
+
+## Reference  
+
+1. https://www.w3schools.com/python/python_turtle_colors.asp  
