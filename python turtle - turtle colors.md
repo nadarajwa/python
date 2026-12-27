@@ -18,7 +18,7 @@ Untuk mengganti warna pena bisa dilakukan sesering yang diinginkan. Warna-warna 
 Turtle mengetahui banyak warna contohnya "red", "green", "blue", "yellow", "orange", "purple", "pink", "brown", "gray", "black", dan "white".
 Selain itu, ada banyak nama di dalam daftar warna HTML yang dapat bekerja juga, seperti "lightblue" dan "gold".  
 4. Warna Hex  
-Bisa juga menggunakan code warna hex, sama seperti di HTML dan CSs.
+Bisa juga menggunakan code warna hex, sama seperti di HTML dan CSS.
 Warna hex dimulai dengan tanda "#", Bisa juga menggunakan pemilihan warna yang telah tersedia pada W3Schools untuk menentukan kode hex dari warna apapun.
 5. Warna Latar Belakang
 Gunakan turtle.bgcolor() untuk mengatur warna latar jendela.
@@ -75,12 +75,73 @@ Contoh code dalam materi turtle colors di W3Schools
   turtle.done()  
   
 ## Example
-### code snipet 1  
-### code snipet 2  
-### code snipet 3  
-### code snipet 4
-### code snipet 5
 
+### code snipet 1  
+- Warna pena: Membuat gambar garis biru  
+
+  import turtle
+
+  t = turtle.Turtle()  
+  t.pencolor("blue")
+  t.forward(50)
+
+  turtle.done()
+  
+### code snipet 2  
+- Ganti warna saat menggambar: Menggambar garis dalam 4 warna
+
+  import turtle  
+
+  t = turtle.Turtle()  
+  t.pencolor("black")  
+  t.forward(50)  
+  t.left(90)  
+  t.pencolor("yellow")  
+  t.forward(50)  
+  t.left(90)  
+  t.pencolor("gray")  
+  t.forward(50)  
+  t.left(90)  
+  t.pencolor("pink")  
+  t.forward(50)
+
+  turtle.done()
+  
+### code snipet 3  
+- Warna hex: Menggambar garis berwarna biru di W3Schools
+
+  import turtle  
+
+  t = turtle.Turtle()  
+  t.pencolor("#0f04aa')  
+  t.forward(50)  
+
+  turtle.done()
+  
+### code snipet 4
+- Warna latar belakang: Membuat latar belakang berwarna emas
+
+  import turtle
+  
+  turtle.bgcolor("gold")  
+
+  t = turtle.Turtle()  
+  t.forward(50)
+
+  turtle.done()
+  
+### code snipet 5
+- Warna latar belakang: Membuat latar belakang berwarna abu-abu
+
+  import turtle
+  
+  turtle.bgcolor("gray")
+
+  t = turtle.Turtle()
+  t.forward(50)
+
+  turtle.done()  
+  
 ## Security and Privacy  
 
 ## Technical Summary  
