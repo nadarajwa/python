@@ -160,7 +160,7 @@ Modul turtle masuk ke dalam bagian dari pustaka standar python dan menggunakan t
 
 ## Compability  
 
-Python turtle memerlukan modul opsional. Installer python.org untuk Windows dan macOS sudah menyertainya, tapi beberapa Distribusi Linux dan platform lain dapat mengemasnya secara terpisah.  
+Grafis turtle memerlukan modul opsional. Installer python.org untuk Windows dan macOS sudah menyertainya, tapi beberapa Distribusi Linux dan platform lain dapat mengemasnya secara terpisah.  
 
 ## Reference  
 
