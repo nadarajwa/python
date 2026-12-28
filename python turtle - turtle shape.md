@@ -101,55 +101,55 @@ Contoh code dalam materi turtle shapes di W3Schools
 ### code snipet 1  
 - Bentur apapun dengan sisi yang sama: Menggambar bentuk dengan 6 sisi
 
-  import turtle
+  import turtle  
 
-  t = turtle.Turtle()
-  sides = 6
+  t = turtle.Turtle()  
+  sides = 6  
 
-  for i in range(sides)
-     t.forward(50)
-     t.left(360 / sides)
+  for i in range(sides)  
+     t.forward(50)  
+     t.left(360 / sides)  
 
-  turtle.done()
+  turtle.done()  
   
 ### code snipet 2  
 - Bentuk dengan fungsi: Menggambar 4 bentuk dengan fungsi
 
-  import turtle
+  import turtle  
 
-  t = turtle.Turtle()
+  t = turtle.Turtle()  
 
   def polygon(sides, size):  
-     for i in range(sides):
-        t.forward(size)
-        t.left(360 / sides)
+     for i in range(sides):  
+        t.forward(size)  
+        t.left(360 / sides)  
 
-  polygon(3, 50)
-  polygon(5, 50)
-  polygon(7, 50)
-  polygon(9, 50)
+  polygon(3, 50)  
+  polygon(5, 50)  
+  polygon(7, 50)  
+  polygon(9, 50)  
 
   turtle.done()  
   
 ### code snipet 3  
 - Gambar lingkaran: Menggambar lingkaran dengan jari-jari 20
 
-  import turtle
+  import turtle  
 
-  t = turtle.Turtle()
-  t.circle(20)
+  t = turtle.Turtle()  
+  t.circle(20)  
 
-  turtle.done()
+  turtle.done()  
   
 ### code snipet 4  
 - Bagian dari lingkaran: Menggambar lingkaran dengan jari-jari 20 dan 145 derajat
 
-  import turtle
+  import turtle  
 
-  t = turtle.Turtle()
-  t.circle(20, 145)
+  t = turtle.Turtle()  
+  t.circle(20, 145)  
 
-  turtle.done()
+  turtle.done()  
   
 ### code snipet 5  
 -  Bagian dari lingkaran: Menggambar lingkaran dengan jari-jari 30 dan 275 derajat
