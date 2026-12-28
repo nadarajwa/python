@@ -69,8 +69,8 @@ Contoh code dalam materi turtle shapes di W3Schools
 
    def polygon(sides, size):  
      For i in range(sides):  
-     t.forward(size)  
-     t.left(360 / sides)
+        t.forward(size)  
+        t.left(360 / sides)  
 
    polygon(3, 80)  
    polygon(4, 80)  
@@ -99,21 +99,92 @@ Contoh code dalam materi turtle shapes di W3Schools
 ## Example  
 
 ### code snipet 1  
-- 
-### code snipet 2  
-### code snipet 3  
-### code snipet 4  
-### code snipet 5  
+- Bentur apapun dengan sisi yang sama: Menggambar bentuk dengan 6 sisi
 
-## Security and Privacy  
+  import turtle
+
+  t = turtle.Turtle()
+  sides = 6
+
+  for i in range(sides)
+     t.forward(50)
+     t.left(360 / sides)
+
+  turtle.done()
+  
+### code snipet 2  
+- Bentuk dengan fungsi: Menggambar 4 bentuk dengan fungsi
+
+  import turtle
+
+  t = turtle.Turtle()
+
+  def polygon(sides, size):  
+     for i in range(sides):
+        t.forward(size)
+        t.left(360 / sides)
+
+  polygon(3, 50)
+  polygon(5, 50)
+  polygon(7, 50)
+  polygon(9, 50)
+
+  turtle.done()  
+  
+### code snipet 3  
+- Gambar lingkaran: Menggambar lingkaran dengan jari-jari 20
+
+  import turtle
+
+  t = turtle.Turtle()
+  t.circle(20)
+
+  turtle.done()
+  
+### code snipet 4  
+- Bagian dari lingkaran: Menggambar lingkaran dengan jari-jari 20 dan 145 derajat
+
+  import turtle
+
+  t = turtle.Turtle()
+  t.circle(20, 145)
+
+  turtle.done()
+  
+### code snipet 5  
+-  Bagian dari lingkaran: Menggambar lingkaran dengan jari-jari 30 dan 275 derajat
+
+  import turtle  
+
+  t = turtle.Turtle()  
+  t.circle(30, 275)  
+
+  turtle.done()  
+
+## Security and Privacy   
+
+Menggambar bentuk dengan turtle tidak memerlukan akses jaringan, sehingga ada keamanan dan privasi khusus.  
 
 ## Technical Summary  
 
+Bentuk digambar dengan menggabungkan gerak dan putar. Poligon secara beraturan dibuat dengan sebuah perulangan, dengan sudut yang akan berputar sebesar 360 dibagi jumlah sisi. Untuk lingkaran dan busur dibentuk dengan circle().  
+
 ## Spesifications  
 
+| **Nama Item** | **Keterangan** |  
+|---|---|  
+| Gerak | forward(), left(), right() |  
+|Sudut poligon | 360 / jumlah sisi |  
+| Lingkaran | circle(jari-jari) |  
+| Busur | Circle(jari-jari, derajat)  | 
+| Satuan ukuran | Piksel |  
+| Fungsi | def |   
+
 ## Compability  
+
+Grafis turtle memerlukan modul opsional. Installer python.org untuk Windows dan macOS sudah menyertainya, tapi beberapa Distribusi Linux dan platform lain dapat mengemasnya secara terpisah.  
 
 ## Reference  
 
 1. Python Turtle Shapes. (t.t.). W3Schools. Diambil 27 Desember 2026, dari https://www.w3schools.com/python/python_turtle_shapes.asp  
-   
+2. turtle—Turtle graphics. (t.t.). Python documentation. Diambil 27 Desember 2026, dari https://docs.python.org/3/library/turtle.html  
